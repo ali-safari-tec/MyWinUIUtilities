@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserControl
+    x:Class="MyWinUIUtilities.UserControls.InternetStatus"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:MyWinUIUtilities.UserControls"
+    xmlns:font="using:MyWinUIUtilities.Tools"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d" x:Name="root">
+
+    <Grid x:Name="MainGrid" Width="auto" Height="auto">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="auto"/>
+            <ColumnDefinition Width="auto"/>
+        </Grid.ColumnDefinitions>
+        <FontIcon Glyph="{Binding IconGlyph}" FontSize="20" Foreground="{Binding IconBrush}" Grid.Column="0" Margin="5"/>
+
+        <TextBlock x:Name="en" Text="{Binding StatusTextEN}" Style="{ThemeResource BodyStrongTextBlockStyle}" Grid.Column="1" Margin="5" VerticalAlignment="Center" HorizontalAlignment="Center" FontFamily="{Binding NewFontFamily, ElementName=root}" font:FontScaleHelper.Enable="True"/>
+        <TextBlock x:Name="fa" Text="{Binding StatusTextFA}" Style="{ThemeResource BodyStrongTextBlockStyle}" Grid.Column="1" Margin="5" VerticalAlignment="Center" HorizontalAlignment="Center" FontFamily="{Binding NewFontFamily, ElementName=root}" font:FontScaleHelper.Enable="True"/>
+    </Grid>
+</UserControl>
